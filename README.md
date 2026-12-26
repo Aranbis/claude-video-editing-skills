@@ -100,4 +100,4 @@ If you like these results, a ⭐ helps other people find them.
 
 ---
 
-<sub>© 2026 Obils. All rights reserved. Obils is not connected to Anthropic, Adobe, Blender or Apple. Names and brands shown here belong to their owners.</sub>
+<sub>© 2026 Obils. All rights reserved. Skills built by <a href="https://www.aranbis.com">Aranbis</a>. Obils is not connected to Anthropic, Adobe, Blender or Apple. Names and brands shown here belong to their owners.</sub>

@@ -98,6 +98,6 @@
 
 ---
 
-<sub>© 2026 Obils. جميع الحقوق محفوظة. لا علاقة لـ Obils بشركات Anthropic أو Adobe أو Blender أو Apple. الأسماء والعلامات المعروضة هنا ملك لأصحابها.</sub>
+<sub>© 2026 Obils. جميع الحقوق محفوظة. المهارات من تطوير <a href="https://www.aranbis.com">Aranbis</a>. لا علاقة لـ Obils بشركات Anthropic أو Adobe أو Blender أو Apple. الأسماء والعلامات المعروضة هنا ملك لأصحابها.</sub>
 
 </div>
